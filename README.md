@@ -51,7 +51,7 @@ Diagrams: draw.io (UML Class Diagrams)
 
 #UML Class Diagrams
 ### before Apply SOLID Diagram
-<img width="500" height="650" alt="before SOLID Diagram" src="https://github.com/user-attachments/assets/635082b0-3acb-40de-be48-5db32456e700" />
+<img width="700" height="800" alt="before SOLID Diagram" src="https://github.com/user-attachments/assets/635082b0-3acb-40de-be48-5db32456e700" />
 
 ### After Apply SOLID Diagram
 <img width="700" height="800" alt="after SOLID" src="https://github.com/user-attachments/assets/f2bb8037-fdaa-4112-b541-d7ea17851218" />
